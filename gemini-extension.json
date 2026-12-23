@@ -1,0 +1,14 @@
+{
+  "name": "big-vik-claw",
+  "version": "1.1.1",
+  "description": "Drive the Big Vik Claw desktop app from Gemini CLI: its tools, panels and plugins over a secure local bridge.",
+  "mcpServers": {
+    "big-vik-claw": {
+      "command": "node",
+      "args": [
+        "${extensionPath}${/}server${/}vik-mcp-server.js"
+      ]
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
