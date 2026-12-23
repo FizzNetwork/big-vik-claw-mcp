@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "big-vik-claw": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@fizznetwork/vik-mcp-server@1.1.1"
+      ]
+    }
+  }
+}
