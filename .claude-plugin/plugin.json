@@ -1,0 +1,19 @@
+{
+  "name": "big-vik-claw",
+  "version": "1.1.1",
+  "description": "Drive the Big Vik Claw desktop AI app from Claude: its tools, panels and plugins over a secure local bridge.",
+  "author": {
+    "name": "FizzNetwork",
+    "url": "https://claw.viktim.xyz"
+  },
+  "homepage": "https://claw.viktim.xyz",
+  "repository": "https://github.com/FizzNetwork/big-vik-claw-mcp",
+  "license": "MIT",
+  "keywords": [
+    "big-vik-claw",
+    "bvc",
+    "desktop",
+    "agent",
+    "mcp"
+  ]
+}
