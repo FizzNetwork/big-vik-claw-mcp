@@ -15,5 +15,6 @@
     "desktop",
     "agent",
     "mcp"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
